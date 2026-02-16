@@ -1,0 +1,29 @@
+html, body{
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-bg1: #d4f7ff;
+  --color-bg2: #fc7abb;
+  --color1: #75e2ea;
+  --color2: #d5e573;
+  --color3: #758aef;
+  --color4: #e288e5;
+  --color5: #b6f2e1;
+  --color-interactives: #9de1ea;
+  --circle-size: 80%;
+  --blending: hard-light;
+}
+
+.bg__gradient {
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  overflow: hidden;
+
+  background: linear-gradient(40deg, var(--color-bg1), var(--color-bg2));
+
+  top: 0;
+  left: 0;
+}
